@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" width="640" height="460" role="img" aria-label="Diagram anatomi 3 komponen utama KopiTetes Pro">
+  <defs>
+    <linearGradient id="anatBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8f2e8" />
+      <stop offset="100%" stop-color="#eee2d1" />
+    </linearGradient>
+    <linearGradient id="darkMetal" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1e150f" />
+      <stop offset="50%" stop-color="#3c2a1e" />
+      <stop offset="100%" stop-color="#1a120c" />
+    </linearGradient>
+    <linearGradient id="goldRing" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d97706" />
+      <stop offset="50%" stop-color="#f59e0b" />
+      <stop offset="100%" stop-color="#b45309" />
+    </linearGradient>
+    <linearGradient id="liquidSmall" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#92400e" />
+      <stop offset="100%" stop-color="#291206" />
+    </linearGradient>
+  </defs>
+
+  <rect width="640" height="460" rx="28" fill="url(#anatBg)" />
+
+  <!-- Header Label Inside Diagram -->
+  <text x="36" y="46" fill="#78350f" font-family="system-ui, sans-serif" font-size="13" font-weight="700">ARSITEKTUR 3 LAPISAN PRESISI</text>
+  <line x1="36" y1="60" x2="604" y2="60" stroke="#dfd0bc" stroke-width="1.5" />
+
+  <!-- Layer 1: Micro-Vacuum Cap -->
+  <g transform="translate(86, 88)">
+    <rect x="28" y="0" width="52" height="16" rx="6" fill="url(#goldRing)" />
+    <rect x="0" y="14" width="108" height="32" rx="10" fill="url(#darkMetal)" />
+    <rect x="0" y="42" width="108" height="8" rx="4" fill="url(#goldRing)" />
+  </g>
+  <line x1="204" y1="116" x2="270" y2="116" stroke="#b45309" stroke-width="1.5" stroke-dasharray="4 4" />
+  <circle cx="270" cy="116" r="4" fill="#b45309" />
+  <g transform="translate(288, 92)">
+    <text x="0" y="18" fill="#1c130d" font-family="system-ui, sans-serif" font-size="16" font-weight="700">1. Katup Vakum Mikro Tanpa Listrik</text>
+    <text x="0" y="39" fill="#665446" font-family="system-ui, sans-serif" font-size="13">Tekan 3 kali untuk memicu ekstraksi dingin cepat</text>
+    <text x="0" y="57" fill="#665446" font-family="system-ui, sans-serif" font-size="13">dengan seal silikon anti-bocor untuk dibawa di tas.</text>
+  </g>
+
+  <!-- Layer 2: Stainless Mesh Filter -->
+  <g transform="translate(106, 178)">
+    <rect x="0" y="0" width="68" height="102" rx="10" fill="#d1d5db" stroke="#6b7280" stroke-width="2" />
+    <line x1="14" y1="12" x2="14" y2="90" stroke="#6b7280" stroke-width="1" stroke-dasharray="3 3" />
+    <line x1="28" y1="12" x2="28" y2="90" stroke="#6b7280" stroke-width="1" stroke-dasharray="3 3" />
+    <line x1="42" y1="12" x2="42" y2="90" stroke="#6b7280" stroke-width="1" stroke-dasharray="3 3" />
+    <line x1="56" y1="12" x2="56" y2="90" stroke="#6b7280" stroke-width="1" stroke-dasharray="3 3" />
+    <rect x="0" y="84" width="68" height="18" rx="6" fill="#374151" />
+  </g>
+  <line x1="184" y1="229" x2="270" y2="229" stroke="#047857" stroke-width="1.5" stroke-dasharray="4 4" />
+  <circle cx="270" cy="229" r="4" fill="#047857" />
+  <g transform="translate(288, 204)">
+    <text x="0" y="18" fill="#1c130d" font-family="system-ui, sans-serif" font-size="16" font-weight="700">2. Filter Mesh Stainless 304 (800-Micron)</text>
+    <text x="0" y="39" fill="#665446" font-family="system-ui, sans-serif" font-size="13">Menahan ampas halus sekaligus meloloskan minyak</text>
+    <text x="0" y="57" fill="#665446" font-family="system-ui, sans-serif" font-size="13">aromatik kopi. Bebas biaya beli kertas filter selamanya.</text>
+  </g>
+
+  <!-- Layer 3: Borosilicate Glass Carafe -->
+  <g transform="translate(88, 308)">
+    <path d="M 4 0 L 100 0 L 106 102 C 106 114, 96 122, 84 122 L 20 122 C 8 122, -2 114, -2 102 Z" fill="#ffffff" fill-opacity="0.72" stroke="#b9a58f" stroke-width="2" />
+    <path d="M 2 44 L 102 44 L 105 100 C 105 111, 95 119, 84 119 L 20 119 C 9 119, 0 111, 0 100 Z" fill="url(#liquidSmall)" />
+    <rect x="0" y="64" width="104" height="32" rx="4" fill="url(#darkMetal)" />
+    <text x="52" y="84" text-anchor="middle" fill="#fcd34d" font-family="system-ui, sans-serif" font-size="9" font-weight="700">450ML</text>
+  </g>
+  <line x1="204" y1="366" x2="270" y2="366" stroke="#b45309" stroke-width="1.5" stroke-dasharray="4 4" />
+  <circle cx="270" cy="366" r="4" fill="#b45309" />
+  <g transform="translate(288, 340)">
+    <text x="0" y="18" fill="#1c130d" font-family="system-ui, sans-serif" font-size="16" font-weight="700">3. Carafe Kaca Borosilicate 450ml</text>
+    <text x="0" y="39" fill="#665446" font-family="system-ui, sans-serif" font-size="13">Tahan suhu -20°C hingga 120°C, tidak menyerap bau,</text>
+    <text x="0" y="57" fill="#665446" font-family="system-ui, sans-serif" font-size="13">dan dilapisi grip silikon anti-selip yang nyaman digenggam.</text>
+  </g>
+</svg>

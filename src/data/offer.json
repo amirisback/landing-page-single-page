@@ -1,0 +1,191 @@
+{
+  "brand": {
+    "name": "KopiTetes Pro",
+    "tagline": "Alat Seduh Cold Brew Portable 10 Menit",
+    "whatsappNumber": "6281290004510",
+    "sku": "KTP-CB-450-PRO"
+  },
+  "promo": {
+    "discountPercent": 45,
+    "regularPrice": 449000,
+    "promoPrice": 249000,
+    "dailyQuotaTotal": 100,
+    "dailyQuotaRemaining": 17,
+    "countdownSeconds": 10425
+  },
+  "comparisons": [
+    {
+      "id": "time",
+      "problem": "Cold brew biasa butuh 12–18 jam di kulkas — sering lupa seduh malam sebelumnya.",
+      "solution": "Ekstraksi vakum mikro selesai hanya dalam 10 menit langsung dengan air dingin."
+    },
+    {
+      "id": "cost",
+      "problem": "Beli es kopi kafe Rp 38.000–48.000 setiap hari menguras lebih dari Rp 1,1 juta/bulan.",
+      "solution": "Biaya per gelas turun jadi Rp 4.500 menggunakan biji kopi favorit Anda sendiri."
+    },
+    {
+      "id": "stomach",
+      "problem": "Kopi seduh panas atau sachet tinggi gula sering memicu asam lambung dan pahit getir.",
+      "solution": "Seduhan dingin menekan kadar asam hingga 67% dengan rasa cokelat-karamel alami."
+    },
+    {
+      "id": "portability",
+      "problem": "Mesin kopi rumahan besar, butuh stopkontak, dan repot dibersihkan saat bepergian.",
+      "solution": "Tanpa listrik, bobot 340g, anti bocor di tas kerja, dan selesai dibilas dalam 20 detik."
+    }
+  ],
+  "specs": [
+    {
+      "label": "Waktu Ekstraksi",
+      "value": "10 Menit",
+      "detail": "Katup vakum mikro mempercepat ekstraksi aroma"
+    },
+    {
+      "label": "Kapasitas Carafe",
+      "value": "450 ml",
+      "detail": "Cukup untuk 2–3 gelas cold brew pekat"
+    },
+    {
+      "label": "Material Utama",
+      "value": "Borosilicate + SS 304",
+      "detail": "Kaca tahan suhu ekstrem & filter 800-micron food-grade"
+    },
+    {
+      "label": "Bobot & Dimensi",
+      "value": "340g • 21 cm",
+      "detail": "Muat cup holder mobil dan saku samping ransel"
+    }
+  ],
+  "boxItems": [
+    "1x Unit KopiTetes Pro 450ml (Borosilicate + Katup Vakum Mikro)",
+    "1x Filter Mesh Presisi Stainless Steel 304 (Tanpa Kertas Filter)",
+    "1x Travel Pouch Neoprene Anti Benturan",
+    "1x Sendok Takar Barista 15g + Sikat Pembersih",
+    "BONUS Peluncuran: 100g Bubuk Arabika Gayo Giling Kasar",
+    "Kartu Garansi Resmi 1 Tahun Tukar Baru + Panduan Resep 5 Menu"
+  ],
+  "stats": [
+    {
+      "value": "4.9 / 5",
+      "label": "Rating Pembeli Asli"
+    },
+    {
+      "value": "3.840+",
+      "label": "Unit Terkirim"
+    },
+    {
+      "value": "67%",
+      "label": "Lebih Rendah Asam"
+    },
+    {
+      "value": "10 Mnt",
+      "label": "Siap Minum Tanpa Listrik"
+    }
+  ],
+  "packages": [
+    {
+      "id": "solo",
+      "name": "Paket Starter Solo",
+      "subtitle": "Cocok untuk stok kopi harian pribadi di meja kerja",
+      "regularPrice": 449000,
+      "promoPrice": 249000,
+      "badge": "Hemat 45%",
+      "popular": false,
+      "items": [
+        "1x Unit KopiTetes Pro 450ml",
+        "1x Travel Pouch Neoprene + Sendok Takar",
+        "Bonus 100g Arabika Gayo Cold Brew Grind",
+        "Garansi Resmi 1 Tahun + Gratis Ongkir Jawa"
+      ]
+    },
+    {
+      "id": "duo",
+      "name": "Paket Hemat Duo",
+      "subtitle": "Untuk pasangan, rekan kantor, atau cadangan di mobil & rumah",
+      "regularPrice": 898000,
+      "promoPrice": 449000,
+      "badge": "Paling Laris",
+      "popular": true,
+      "items": [
+        "2x Unit KopiTetes Pro 450ml",
+        "2x Travel Pouch Neoprene + 2x Sendok Takar",
+        "Bonus 250g Arabika Gayo + 1x Gelas Double-Wall",
+        "Garansi Resmi 1 Tahun + Gratis Ongkir Seluruh Indonesia"
+      ]
+    },
+    {
+      "id": "barista",
+      "name": "Paket Barista Pro",
+      "subtitle": "Lengkap dengan manual grinder keramik untuk giling segar",
+      "regularPrice": 1150000,
+      "promoPrice": 599000,
+      "badge": "Set Lengkap",
+      "popular": false,
+      "items": [
+        "2x Unit KopiTetes Pro 450ml",
+        "1x Manual Coffee Grinder Burr Keramik",
+        "Bonus 250g Biji Arabika Gayo & Toraja",
+        "Garansi Resmi 1 Tahun + Prioritas Kirim Hari Sama"
+      ]
+    }
+  ],
+  "testimonials": [
+    {
+      "id": "rev-1",
+      "name": "Dimas Prakoso",
+      "city": "Jakarta Selatan",
+      "packageBought": "Paket Starter Solo",
+      "rating": 5,
+      "quote": "Biasanya keluar hampir Rp 45 ribu tiap pagi buat beli es kopi sebelum meeting. Pakai KopiTetes Pro tinggal masukin bubuk kopi pas buka laptop, 10 menit langsung jernih tanpa ampas dan lambung tetap aman."
+    },
+    {
+      "id": "rev-2",
+      "name": "Nadia Kusuma",
+      "city": "Bandung",
+      "packageBought": "Paket Hemat Duo",
+      "rating": 5,
+      "quote": "Awalnya ragu masa 10 menit bisa sepekat seduhan semalaman. Ternyata beneran keluar aroma manis cokelatnya! Suami langsung ambil satu unit lagi buat dibawa dinas luar kota."
+    },
+    {
+      "id": "rev-3",
+      "name": "Rendra Wijaya",
+      "city": "Surabaya",
+      "packageBought": "Paket Barista Pro",
+      "rating": 5,
+      "quote": "Paling suka karena bersihinnya gampang banget, tinggal putar filter stainless dan bilas di wastafel kantor. Nggak perlu beli kertas filter terus-terusan dan kaca borosilicate-nya terasa solid."
+    }
+  ],
+  "faqs": [
+    {
+      "id": "faq-1",
+      "question": "Bagaimana KopiTetes Pro bisa menyeduh cold brew hanya dalam 10 menit?",
+      "answer": "Tutup vakum mikro menciptakan siklus tekanan ringan di ruang filter stainless 304 sehingga air dingin menembus pori bubuk kopi jauh lebih cepat tanpa ekstraksi panas. Hasilnya tetap pekat, jernih, dan rendah asam seperti perendaman 12 jam."
+    },
+    {
+      "id": "faq-2",
+      "question": "Apakah harus memakai bubuk kopi khusus?",
+      "answer": "Tidak wajib. Anda bisa memakai bubuk kopi giling sedang hingga kasar (medium-coarse) dari kedai atau supermarket favorit. Setiap paket peluncuran juga sudah termasuk bonus 100g–250g Arabika Gayo dengan ukuran giling ideal."
+    },
+    {
+      "id": "faq-3",
+      "question": "Apakah benar-benar aman untuk lambung yang sensitif?",
+      "answer": "Ya. Karena seluruh proses menggunakan air suhu ruang atau air dingin tanpa perebusan, senyawa asam klorogenat dan minyak pahit yang memicu perih lambung berkurang hingga 67% dibanding kopi seduh panas."
+    },
+    {
+      "id": "faq-4",
+      "question": "Bagaimana jika barang pecah saat pengiriman kurir?",
+      "answer": "Setiap pesanan dikirim dengan busa pelindung ganda dan dilindungi Garansi Tukar Baru 100%. Cukup kirim video unboxing melalui WhatsApp resmi kami dan unit pengganti langsung dikirim tanpa biaya kirim ulang."
+    },
+    {
+      "id": "faq-5",
+      "question": "Apakah bisa bayar di tempat (COD) dan berapa lama pengiriman?",
+      "answer": "Bisa. Kami melayani COD ke seluruh wilayah terjangkau di Indonesia, serta QRIS dan Transfer Bank. Pesanan sebelum pukul 15.00 WIB dikirim di hari yang sama dari gudang Jakarta dengan estimasi 1–3 hari kerja."
+    },
+    {
+      "id": "faq-6",
+      "question": "Apakah butuh listrik, baterai, atau kertas filter tambahan?",
+      "answer": "Sama sekali tidak. KopiTetes Pro bekerja 100% mekanis tanpa listrik maupun baterai, dan dilengkapi filter mesh stainless 304 800-micron yang dapat dipakai bertahun-tahun tanpa perlu membeli kertas filter."
+    }
+  ]
+}

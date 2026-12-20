@@ -3,59 +3,88 @@
 @variant dark (&:where(.dark, .dark *));
 
 :root {
-  --background: #ffffff;
-  --foreground: #09090b;
+  /* Warm Cream & Espresso Surface Tokens */
+  --background: #faf7f2;
+  --foreground: #1c130d;
+  --surface-subtle: #f3ece1;
   --card: #ffffff;
-  --card-foreground: #09090b;
+  --card-foreground: #1c130d;
   --popover: #ffffff;
-  --popover-foreground: #09090b;
-  --primary: #18181b;
-  --primary-foreground: #fafafa;
-  --secondary: #f4f4f5;
-  --secondary-foreground: #18181b;
-  --muted: #f4f4f5;
-  --muted-foreground: #71717a;
-  --accent: #f4f4f5;
-  --accent-foreground: #18181b;
-  --destructive: #ef4444;
-  --destructive-foreground: #fafafa;
-  --border: #e4e4e7;
-  --input: #e4e4e7;
-  --ring: #18181b;
-  --radius: 0.5rem;
+  --popover-foreground: #1c130d;
+
+  /* Warm Espresso Amber Brand Primary */
+  --primary: #b45309;
+  --primary-hover: #92400e;
+  --primary-foreground: #fffbf5;
+
+  /* High-Contrast Conversion CTA (Emerald) */
+  --cta: #047857;
+  --cta-hover: #065f46;
+  --cta-foreground: #ffffff;
+
+  /* Supporting Semantic Tokens */
+  --secondary: #f1e7d9;
+  --secondary-foreground: #2c1e14;
+  --muted: #efe6d8;
+  --muted-foreground: #665446;
+  --accent: #fef3c7;
+  --accent-foreground: #78350f;
+  --destructive: #dc2626;
+  --destructive-foreground: #ffffff;
+  --border: #e5d8c7;
+  --input: #dfd0bc;
+  --ring: #b45309;
+  --radius: 0.75rem;
 }
 
 .dark {
-  --background: #09090b;
-  --foreground: #fafafa;
-  --card: #09090b;
-  --card-foreground: #fafafa;
-  --popover: #09090b;
-  --popover-foreground: #fafafa;
-  --primary: #fafafa;
-  --primary-foreground: #18181b;
-  --secondary: #27272a;
-  --secondary-foreground: #fafafa;
-  --muted: #27272a;
-  --muted-foreground: #a1a1aa;
-  --accent: #27272a;
-  --accent-foreground: #fafafa;
-  --destructive: #7f1d1d;
-  --destructive-foreground: #fafafa;
-  --border: #27272a;
-  --input: #27272a;
-  --ring: #d4d4d8;
+  /* Deep Roasted Espresso Surfaces */
+  --background: #0f0b08;
+  --foreground: #f8f2ea;
+  --surface-subtle: #17110c;
+  --card: #1b140f;
+  --card-foreground: #f8f2ea;
+  --popover: #1b140f;
+  --popover-foreground: #f8f2ea;
+
+  /* Bright Amber Primary for Dark Surfaces */
+  --primary: #f59e0b;
+  --primary-hover: #d97706;
+  --primary-foreground: #140c05;
+
+  /* High-Contrast Conversion CTA (Emerald) */
+  --cta: #059669;
+  --cta-hover: #10b981;
+  --cta-foreground: #ffffff;
+
+  /* Supporting Dark Semantic Tokens */
+  --secondary: #261d16;
+  --secondary-foreground: #f3e9dc;
+  --muted: #241b14;
+  --muted-foreground: #b8a695;
+  --accent: #3a260c;
+  --accent-foreground: #fcd34d;
+  --destructive: #ef4444;
+  --destructive-foreground: #ffffff;
+  --border: #31251c;
+  --input: #3b2d22;
+  --ring: #f59e0b;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
+  --color-surface-subtle: var(--surface-subtle);
   --color-card: var(--card);
   --color-card-foreground: var(--card-foreground);
   --color-popover: var(--popover);
   --color-popover-foreground: var(--popover-foreground);
   --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
   --color-primary-foreground: var(--primary-foreground);
+  --color-cta: var(--cta);
+  --color-cta-hover: var(--cta-hover);
+  --color-cta-foreground: var(--cta-foreground);
   --color-secondary: var(--secondary);
   --color-secondary-foreground: var(--secondary-foreground);
   --color-muted: var(--muted);
@@ -75,8 +104,41 @@
   --font-mono: var(--font-geist-mono);
 }
 
+html {
+  overflow-x: clip;
+  scroll-behavior: smooth;
+}
+
 body {
+  overflow-x: clip;
   background: var(--background);
   color: var(--foreground);
-  font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+  font-family:
+    var(--font-geist-sans),
+    system-ui,
+    -apple-system,
+    sans-serif;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
 }
