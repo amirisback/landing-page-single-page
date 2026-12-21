@@ -17,7 +17,7 @@ export default async function Home() {
     name: landingOfferData.brand.name,
     description: dict.metadata.description,
     sku: landingOfferData.brand.sku,
-    image: `${seoConfig.siteUrl}/images/kopitetes-hero.svg`,
+    image: `${seoConfig.siteUrl}/images/kopitetes-hero.webp`,
     brand: {
       "@type": "Brand",
       name: landingOfferData.brand.name,

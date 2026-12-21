@@ -209,10 +209,10 @@ export function LandingPageClient({ data, copy }: LandingPageClientProps) {
             <div className="lg:col-span-5">
               <div className="mx-auto max-w-md overflow-hidden rounded-3xl border border-border bg-surface-subtle shadow-lg">
                 <Image
-                  src="/images/kopitetes-hero.svg"
+                  src="/images/kopitetes-hero.webp"
                   alt={`${data.brand.name} — ${data.brand.tagline}`}
-                  width={640}
-                  height={680}
+                  width={1000}
+                  height={1000}
                   preload
                   className="h-auto w-full object-cover"
                 />
@@ -305,10 +305,10 @@ export function LandingPageClient({ data, copy }: LandingPageClientProps) {
           <div className="mt-10 grid grid-cols-1 items-center gap-8 lg:grid-cols-12 lg:gap-10">
             <div className="overflow-hidden rounded-2xl border border-border bg-surface-subtle shadow-xs lg:col-span-6">
               <Image
-                src="/images/kopitetes-anatomy.svg"
+                src="/images/kopitetes-anatomy.webp"
                 alt={`Anatomi komponen ${data.brand.name}`}
-                width={640}
-                height={460}
+                width={1000}
+                height={750}
                 className="h-auto w-full object-cover"
               />
             </div>
@@ -381,10 +381,10 @@ export function LandingPageClient({ data, copy }: LandingPageClientProps) {
 
             <div className="overflow-hidden rounded-2xl border border-border bg-card shadow-xs lg:col-span-6">
               <Image
-                src="/images/kopitetes-bundle.svg"
+                src="/images/kopitetes-bundle.webp"
                 alt={`Isi kotak peluncuran ${data.brand.name}`}
-                width={640}
-                height={420}
+                width={1000}
+                height={750}
                 className="h-auto w-full object-cover"
               />
             </div>
